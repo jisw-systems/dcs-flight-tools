@@ -327,6 +327,59 @@
 
 > A partir de 4.500 metros, supercargador a segunda marcha; no exceder 1000 mmHg en esta configuración.
 
+## MiG-15bis Fagot - Checklist
+
+### Checklist
+- Set the generator ON and request ground electrical power
+- Turn on all right-panel switches except the battery
+- Turn on the fuel pumps, ignition, fuel transfer, and left-panel instrument lighting
+- Set the throttle to IDLE, uncover the starter, and press it for 3 seconds
+- At 600 RPM, open the fuel valve to 50%
+- At 1000 RPM, open the fuel valve to 100% and wait for 2500 RPM
+- Accelerate to 4500-5000 RPM until the generator light turns off
+- Disconnect ground electrical power and turn on the battery
+- Turn on the Pitot heater
+- Arm the cannons until their indicator lights turn on
+- Check the trim light and set speedbrakes IN
+- Close the canopy and pressurize the cabin
+- Unlock the landing gear lever
+
+### Technical Notes
+- Do not exceed 700 °C exhaust gas temperature or Mach 0.85.
+
+## MiG-21bis Fishbed - Checklist
+
+### Engine Start
+- Turn on PO-750 START No. 1 and No. 2, and BATTERY HEAT
+- Turn on BATTERY GROUND PWR, DC GEN, and AC GND PWR
+- Check voltage; if it is below 24.5 V, request ground electrical power
+- Turn on No. 1 and No. 3 GR FUEL PUMP and DISP TK FUEL PUMP
+- Turn on RADIO and select a channel and volume
+- Turn on FIRE EXT and ENG APU
+- Unlock the throttle and set it to MIN
+- Press ENGINE STARTER for 3-4 seconds and confirm the ENGINE START light
+- When RPM begins to rise, advance the throttle 0.5 in
+- Wait for IDLE (N1 35%, N2 50%)
+- Confirm ENGINE START, BOOSTER PRESSURE, HYDRAULIC PRESSURE, DC GEN, and AC GEN lights go out
+- Turn on GYRO FDS AP RDR SIGNAL and GYRO FDS DA-200 RDR AP SIGNAL
+- Turn on NOSE, PUMP UNIT, and TRIM SYSTEM
+- Turn on ARC, RAD ALT, RSBN, GYRO, FDS, AP, and AP PITCH
+- Press FDS for 5 seconds
+- Close and lock the canopy
+- Set the Pitot mode to MAIN
+- Turn on PITOT CLK MIRROR HEAT and EMER PITOT
+- Disconnect ground electrical power if connected
+
+### Armament
+- Turn on IR-SAR HEAT, PYLON 1-2 PWR, and PYLON 3-4 PWR
+- Turn on GUN, SIGHT, CAM, and SRZO
+- Select the IFF code for the mission
+- Turn on ATC and select the appropriate channel
+- Turn on TYP 81 and RWR
+- Set the radar to STANDBY (center position)
+- Turn on PIPER and ASP FIXED NET
+- Adjust PIPER and ASP FIXED NET brightness
+
 ## F/A-18C Hornet - Checklist Cold Start quick
 
 ### Checklist
